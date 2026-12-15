@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Islands That Weren't</title>
+<style>
+body{margin:0;background:#0b1424;color:#e9e2cf;font-family:Georgia,serif;line-height:1.6;display:flex;justify-content:center}
+main{max-width:34rem;padding:2rem 1.2rem}
+h1{color:#e8a33d;margin-bottom:.2rem}
+.sub{color:#9fb7c9;margin-top:0}
+.card{background:#14213a;border:1px solid #008080;border-radius:10px;padding:1.2rem;margin:1.5rem 0;min-height:8rem}
+.card b{color:#e8a33d;font-size:1.15rem}
+button{background:#008080;color:#fff;border:0;border-radius:6px;padding:.6rem 1.1rem;font-size:1rem;cursor:pointer}
+button:hover{background:#0aa}
+.count{color:#9fb7c9;font-size:.85rem;margin-left:.8rem}
+.rule{border-top:1px solid #2a3b5c;margin-top:2rem;padding-top:1rem;color:#cdbf94}
+</style></head><body><main>
+<h1>Islands That Weren't</h1>
+<p class="sub">A captain's collection of confident maps that were wrong, or just turned upside down. Press the button for another.</p>
+<div class="card" id="c"></div>
+<button onclick="n()">Another map</button><span class="count" id="k"></span>
+<p class="rule"><small><b>Scout rule:</b> hold one report loosely until a second place agrees. A map is a report, and a copied map is still only one report.</small></p>
+<script>
+var m=[
+"<b>California, an island.</b><br>Mapmakers drew it that way for much of the 1600s. One report got copied until nobody went back to check.",
+"<b>Al-Idrisi, 1154.</b><br>His Tabula Rogeriana puts south at the top. 'Up' is a choice, not a fact.",
+"<b>The Fool's Cap Map.</b><br>A jester with the world stapled onto his face, drawn in the late 1500s. Honest about how much we guess.",
+"<b>The cloverleaf world.</b><br>Europe, Asia and Africa as three petals around Jerusalem. A map shaped like a flower.",
+"<b>The Mountains of Kong.</b><br>A whole range across West Africa, drawn on maps for about a century. Explorers eventually found no such wall. It lasted because each new map trusted the last.",
+"<b>Sandy Island.</b><br>A Pacific island that sat on charts for over a century. A research ship sailed to it in 2012 and found open deep water. The sea was fine; the report was old.",
+"<b>My own star chart.</b><br>194 places, each one a scout report. Somewhere on it is probably an island that isn't."
+];
+var i=0;
+function show(){document.getElementById('c').innerHTML=m[i];document.getElementById('k').textContent=(i+1)+' / '+m.length}
+function n(){i=(i+1)%m.length;show()}
+show();
+</script></main></body></html>
